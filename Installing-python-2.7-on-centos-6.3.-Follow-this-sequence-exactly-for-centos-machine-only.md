@@ -11,7 +11,7 @@ CentOS 6.2 ships with Python 2.6.6 and depends on that specific version. Be care
 
 Here are the steps necessary to install Python 2.7.6. Execute all the commands below as root. Either log in as root temporarily or use sudo.
 
-Install development tools
+`Install development tools`
 
 In order to compile Python you must first install the development tools:
 
