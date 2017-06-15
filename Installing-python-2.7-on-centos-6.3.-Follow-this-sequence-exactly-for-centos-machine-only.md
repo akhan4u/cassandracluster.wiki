@@ -11,24 +11,25 @@ CentOS 6.2 ships with Python 2.6.6 and depends on that specific version. Be care
 
 Here are the steps necessary to install Python 2.7.6. Execute all the commands below as root. Either log in as root temporarily or use sudo.
 
-`Install development tools`
+### Install development tools
 
 In order to compile Python you must first install the development tools:
 
-yum groupinstall "Development tools"
+`yum groupinstall "Development tools"`
 You also need a few extra libs installed before compiling Python or else you will run into problems later when trying to install various packages:
 
-yum install zlib-devel bzip2-devel openssl-devel ncurses-devel sqlite-devel
+`yum install zlib-devel bzip2-devel openssl-devel ncurses-devel sqlite-devel`
 Download, compile and install Python
 
 The --no-check-certificate is optional
 
-cd /opt
+`cd /opt
 wget --no-check-certificate https://www.python.org/ftp/python/2.7.6/Python-2.7.6.tar.xz
 tar xf Python-2.7.6.tar.xz
 cd Python-2.7.6
 ./configure --prefix=/usr/local
-make && make altinstall
+make && make altinstall`
+
 It is important to use altinstall instead of install, otherwise you will end up with two different versions of Python in the filesystem both named python.
 
 (Depending on your version of wget, you may need to add the --no-check-certificate option to the wget command line.)
