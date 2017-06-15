@@ -40,7 +40,7 @@ The easy_install's in /usr/bin are for 2.6
     -rwxr-xr-x. 1 root root 331 Nov 11  2010 /usr/bin/easy_install-2.6
     -rwxr-xr-x. 1 root root 323 Nov 11  2010 /usr/bin/easy_install
 
-###I would recommend python 2.7 on all local machines
+### I would recommend python 2.7 on all local machines
 I suspect  everyone is already ok?. To check:
 
     [root@apu etc]# python -V
@@ -65,7 +65,7 @@ I believe only the x86_64 zlib is needed. i.e. you don't need 32-bit and 64-bit,
 
 (also okay for centos 6.4)
 
-###How to install Python 2.7.6 on CentOS 6.3 (6.2 and 6.4 okay too, probably others)
+### How to install Python 2.7.6 on CentOS 6.3 (6.2 and 6.4 okay too, probably others)
 
 stolen from Daniel Eriksson. Thanks Daniel!
 
@@ -78,7 +78,7 @@ CentOS 6.2 ships with Python 2.6.6 and depends on that specific version. Be care
 Here are the steps necessary to install Python 2.7.6. 
 Execute all the commands below as root. Either log in as root temporarily or use sudo.
 
-###Install development tools
+### Install development tools
 
 In order to compile Python you must first install the development tools:
 
@@ -88,7 +88,7 @@ You also need a few extra libs installed before compiling Python or else you wil
 
     yum install zlib-devel bzip2-devel openssl-devel ncurses-devel sqlite-devel
 
-###Download, compile and install Python
+### Download, compile and install Python
 
 The --no-check-certificate is optional
 
@@ -154,7 +154,7 @@ final check:
     Type "help", "copyright", "credits" or "license" for more information.
 
 
-###Installing and configuring distribute (setuptools)
+### Installing and configuring distribute (setuptools)
 
 After installing Python 2.7.6 you also need to install distribute (setuptools) so you can easily install new packages in the right location.
 
